@@ -1,0 +1,13 @@
+data/train/
+data/nolabel_test/
+frames_cache/
+checkpoints/*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
